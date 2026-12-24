@@ -29,6 +29,8 @@
 									</div>
 									<p class="text ">
 										{{ item.name }}
+										<b-icon v-if="!item.anonymous" :title="$t('Password protected')" class="ml-1"
+											custom-size="mdi-18px" icon="lock"></b-icon>
 									</p>
 									<div class="action-wrapper mr-3">
 										<!-- Action Button Start -->

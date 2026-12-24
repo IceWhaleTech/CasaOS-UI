@@ -11,6 +11,9 @@
 			>
 				<h3 class="title is-header mb-0">{{ $t("Shared Folders") }}</h3>
 			</div>
+			<b-button class="mr-4" icon-left="lock" rounded size="is-small" @click="changeSharePassword">
+				{{ $t("Folder password") }}
+			</b-button>
 			<b-icon class="close-button" icon="close-outline" pack="casa" @click.native="$emit('close');" />
 		</header>
 		<!-- Header End -->
@@ -43,8 +46,10 @@
 <script>
 import ShareListView from "./ShareListView.vue";
 import events        from "@/events/events";
+import shareAccess   from "@/mixins/shareAccess";
 
 export default {
+	mixins: [shareAccess],
 	data() {
 		return {
 			list: [],
@@ -59,6 +64,11 @@ export default {
 
 	mounted() {
 		this.getSharedList();
+		this.$EventBus.$on(events.SHARE_ACCESS_CHANGED, this.getSharedList);
+	},
+
+	beforeDestroy() {
+		this.$EventBus.$off(events.SHARE_ACCESS_CHANGED, this.getSharedList);
 	},
 
 	methods: {
@@ -76,6 +86,7 @@ export default {
 						is_dir: true,
 						name: name,
 						path: item.path,
+						anonymous: item.anonymous,
 						size: 0,
 						write: false,
 					};

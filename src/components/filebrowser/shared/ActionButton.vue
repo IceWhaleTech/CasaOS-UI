@@ -24,6 +24,9 @@
 			<b-dropdown-item aria-role="menuitem" @click="goto">
 				{{ $t('Go to') }}
 			</b-dropdown-item>
+			<b-dropdown-item aria-role="menuitem" @click="setShareProtected(item, item.anonymous)">
+				{{ item.anonymous ? $t('Require password') : $t('Remove password') }}
+			</b-dropdown-item>
 			<hr class="dropdown-divider">
 			<b-dropdown-item aria-role="menuitem" class="has-text-danger" @click="unShare">
 				{{ $t('UnShare') }}
@@ -35,8 +38,10 @@
 <script>
 import ShareDetial from './ShareDetial.vue'
 import events      from '@/events/events';
+import shareAccess from '@/mixins/shareAccess';
 
 export default {
+	mixins: [shareAccess],
 	props: {
 		index: Number,
 		item: Object

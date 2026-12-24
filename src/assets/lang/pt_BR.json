@@ -409,5 +409,17 @@
   "Installing {title}": "Instalando {title}",
   "Legacy app (To be rebuilt).": "Aplicativo legado (a ser reconstruído).",
   "To be rebuilt.": "A ser reconstruído.",
-  "launch-and-open": "Iniciar e abrir"
+  "launch-and-open": "Iniciar e abrir",
+  "Shared folder password": "Senha das pastas compartilhadas",
+  "Folder password": "Senha das pastas",
+  "All protected folders use the username {username} and this password.": "Todas as pastas protegidas usam o usuário {username} e esta senha.",
+  "Use at least 8 characters.": "Use pelo menos 8 caracteres.",
+  "The passwords do not match.": "As senhas não são iguais.",
+  "Password saved.": "Senha salva.",
+  "Require password": "Exigir senha",
+  "Remove password": "Remover senha",
+  "Password protected": "Protegida por senha",
+  "This folder now requires a password.": "Esta pasta agora exige senha.",
+  "This folder no longer requires a password.": "Esta pasta não exige mais senha.",
+  "This folder requires a password. Sign in with the username {username}.": "Esta pasta exige senha. Entre com o usuário {username}."
 }

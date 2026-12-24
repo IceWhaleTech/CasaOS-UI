@@ -34,6 +34,9 @@
 					<b-input :value="macPath" expanded icon-pack="casa" icon-right="copy" icon-right-clickable name="subject"
 							 readonly @icon-right-click="copyToClipboard(macPath)"></b-input>
 				</b-field>
+				<div v-if="username" class="is-size-14px mb-5">
+					{{ $t('This folder requires a password. Sign in with the username {username}.', {username}) }}
+				</div>
 			</div>
 
 		</section>
@@ -59,6 +62,11 @@ export default {
 			default: () => ({})
 		},
 	},
+	data() {
+		return {
+			username: '',
+		}
+	},
 	computed: {
 		pcPath() {
 			const name = this.item.path.split('/').pop()
@@ -69,8 +77,17 @@ export default {
 			return "smb://" + this.$baseIp + `/` + name
 		},
 	},
-	created() {
-
+	async created() {
+		try {
+			const shares = await this.$api.samba.getShares()
+			const share = shares.data.data.find(({path}) => path === this.item.path)
+			if (share && !share.anonymous) {
+				const password = await this.$api.samba.getSharePassword()
+				this.username = password.data.data.username
+			}
+		} catch (error) {
+			console.error(error)
+		}
 	},
 	methods: {
 		copyToClipboard(value) {

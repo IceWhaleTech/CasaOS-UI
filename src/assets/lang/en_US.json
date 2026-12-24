@@ -409,5 +409,17 @@
   "Installing {title}": "Installing {title}",
   "Legacy app (To be rebuilt).": "Legacy app (To be rebuilt).",
   "To be rebuilt.": "To be rebuilt.",
-  "launch-and-open": "Launch and open"
+  "launch-and-open": "Launch and open",
+  "Shared folder password": "Shared folder password",
+  "Folder password": "Folder password",
+  "All protected folders use the username {username} and this password.": "All protected folders use the username {username} and this password.",
+  "Use at least 8 characters.": "Use at least 8 characters.",
+  "The passwords do not match.": "The passwords do not match.",
+  "Password saved.": "Password saved.",
+  "Require password": "Require password",
+  "Remove password": "Remove password",
+  "Password protected": "Password protected",
+  "This folder now requires a password.": "This folder now requires a password.",
+  "This folder no longer requires a password.": "This folder no longer requires a password.",
+  "This folder requires a password. Sign in with the username {username}.": "This folder requires a password. Sign in with the username {username}."
 }
