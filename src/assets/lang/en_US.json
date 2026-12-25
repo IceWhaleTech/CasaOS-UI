@@ -274,6 +274,7 @@
   "I Got it": "Got it",
   "Follow the guide to start sharing your files on the local network.": "Follow the guide to start sharing your files on the local network.",
   "Eject Success": "Eject succeeded",
+  "Some files could not be copied or moved. The originals were kept.": "Some files could not be copied or moved. The originals were kept.",
   "Eject Failed": "Eject failed",
   "Server Address": "Server address",
   "eg : smb://192.168.1.1": "E.g. smb://192.168.1.1",
