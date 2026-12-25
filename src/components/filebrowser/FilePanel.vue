@@ -1112,6 +1112,13 @@ export default {
 				if (task.finished && task.to === this.currentPath) {
 					this.reload();
 				}
+				if (task.finished && task.status === "FAILED") {
+					this.$buefy.toast.open({
+						message: this.$t("Some files could not be copied or moved. The originals were kept."),
+						type: "is-danger",
+						duration: 5000,
+					});
+				}
 			});
 		},
 		"casaos:system:utilization"() {
