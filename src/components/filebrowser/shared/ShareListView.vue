@@ -34,7 +34,7 @@
 									</p>
 									<div class="action-wrapper mr-3">
 										<!-- Action Button Start -->
-										<action-button :index="index" :item="item"></action-button>
+										<action-button :class="{ show: isMobile }" :index="index" :item="item"></action-button>
 										<!-- Action Button End -->
 									</div>
 								</div>
