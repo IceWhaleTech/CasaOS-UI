@@ -24,7 +24,7 @@
 			<b-dropdown-item aria-role="menuitem" @click="goto">
 				{{ $t('Go to') }}
 			</b-dropdown-item>
-			<b-dropdown-item aria-role="menuitem" @click="setShareProtected(item, item.anonymous)">
+			<b-dropdown-item ariaRole="menuitem" @click="setShareProtected(item, item.anonymous)">
 				{{ item.anonymous ? $t('Require password') : $t('Remove password') }}
 			</b-dropdown-item>
 			<hr class="dropdown-divider">
