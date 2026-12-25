@@ -17,6 +17,7 @@ const events = {
 	RELOAD_APP_LIST: 'reloadAppList',
 	UPDATE_SYNC_STATUS: 'updateSyncStatus',
 	UN_SHARE: 'unShare',
+	SHARE_ACCESS_CHANGED: 'shareAccessChanged',
 	GOTO: 'goto',
 	SELECT_SHARE: 'selectShare',
 	RELOAD_MOUNT_LIST: 'reloadMountList',

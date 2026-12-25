@@ -39,6 +39,21 @@ const samba = {
 		return api.post(`${PREFIX}/shares`, data);
 	},
 
+	// change who can open a share
+	updateShare(id, data) {
+		return api.put(`${PREFIX}/shares/${id}`, data);
+	},
+
+	// get the username for protected shares and whether its password is set
+	getSharePassword() {
+		return api.get(`${PREFIX}/shares/password`);
+	},
+
+	// set the password for protected shares
+	setSharePassword(password) {
+		return api.put(`${PREFIX}/shares/password`, {password});
+	},
+
 	// delete a share
 	deleteShare(id) {
 		return api.delete(`${PREFIX}/shares/${id}`);
