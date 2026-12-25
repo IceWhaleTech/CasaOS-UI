@@ -421,5 +421,7 @@
   "Password protected": "Password protected",
   "This folder now requires a password.": "This folder now requires a password.",
   "This folder no longer requires a password.": "This folder no longer requires a password.",
-  "This folder requires a password. Sign in with the username {username}.": "This folder requires a password. Sign in with the username {username}."
+  "This folder requires a password. Sign in with the username {username}.": "This folder requires a password. Sign in with the username {username}.",
+  "This folder is inside {path}, which is shared without a password. Protect or stop sharing that folder first.": "This folder is inside {path}, which is shared without a password. Protect or stop sharing that folder first.",
+  "This folder contains {path}, which requires a password. Remove its password or stop sharing it first.": "This folder contains {path}, which requires a password. Remove its password or stop sharing it first."
 }

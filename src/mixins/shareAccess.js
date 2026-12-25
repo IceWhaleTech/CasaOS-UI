@@ -1,3 +1,4 @@
+import escape             from 'lodash/escape';
 import events             from '@/events/events';
 import SharePasswordModal from '@/components/filebrowser/shared/SharePasswordModal.vue';
 
@@ -68,8 +69,14 @@ export default {
 		},
 
 		showShareError(error) {
+			const {success, message, data} = error.response?.data || {}
+			const conflicts = {
+				70003: 'This folder is inside {path}, which is shared without a password. Protect or stop sharing that folder first.',
+				70004: 'This folder contains {path}, which requires a password. Remove its password or stop sharing it first.',
+			}
 			this.$buefy.toast.open({
-				message: error.response?.data?.message || error.message,
+				duration: conflicts[success] ? 6000 : 2000,
+				message: conflicts[success] ? this.$t(conflicts[success], {path: escape(data)}) : message || error.message,
 				type: 'is-danger'
 			})
 		},

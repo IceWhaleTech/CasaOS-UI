@@ -421,5 +421,7 @@
   "Password protected": "Protegida por senha",
   "This folder now requires a password.": "Esta pasta agora exige senha.",
   "This folder no longer requires a password.": "Esta pasta não exige mais senha.",
-  "This folder requires a password. Sign in with the username {username}.": "Esta pasta exige senha. Entre com o usuário {username}."
+  "This folder requires a password. Sign in with the username {username}.": "Esta pasta exige senha. Entre com o usuário {username}.",
+  "This folder is inside {path}, which is shared without a password. Protect or stop sharing that folder first.": "Esta pasta está dentro de {path}, que é compartilhada sem senha. Primeiro, proteja ou pare de compartilhar aquela pasta.",
+  "This folder contains {path}, which requires a password. Remove its password or stop sharing it first.": "Esta pasta contém {path}, que exige senha. Primeiro, remova a senha ou pare de compartilhar aquela pasta."
 }
